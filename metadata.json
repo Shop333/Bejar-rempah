@@ -1,0 +1,6 @@
+{
+  "name": "Rempah Nusantara",
+  "description": "Platform e-commerce rempah premium asli Indonesia dengan asisten pintar Rempah AI, database resep, pelacak pesanan, dan dashboard supplier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
